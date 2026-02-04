@@ -1,0 +1,151 @@
+[ {
+  "teamName" : "Buffalo Sabres",
+  "year" : 1990,
+  "epochTime" : 1770221738791,
+  "winPercentage" : 0.388
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1990,
+  "epochTime" : 1770221739012,
+  "winPercentage" : 0.388
+}, {
+  "teamName" : "Minnesota North Stars",
+  "year" : 1990,
+  "epochTime" : 1770221739104,
+  "winPercentage" : 0.338
+}, {
+  "teamName" : "New York Islanders",
+  "year" : 1990,
+  "epochTime" : 1770221739228,
+  "winPercentage" : 0.312
+}, {
+  "teamName" : "Quebec Nordiques",
+  "year" : 1990,
+  "epochTime" : 1770221739386,
+  "winPercentage" : 0.2
+}, {
+  "teamName" : "Toronto Maple Leafs",
+  "year" : 1990,
+  "epochTime" : 1770221739460,
+  "winPercentage" : 0.287
+}, {
+  "teamName" : "Vancouver Canucks",
+  "year" : 1990,
+  "epochTime" : 1770221739513,
+  "winPercentage" : 0.35
+}, {
+  "teamName" : "Winnipeg Jets",
+  "year" : 1990,
+  "epochTime" : 1770221739591,
+  "winPercentage" : 0.325
+}, {
+  "teamName" : "Buffalo Sabres",
+  "year" : 1991,
+  "epochTime" : 1770221739678,
+  "winPercentage" : 0.388
+}, {
+  "teamName" : "Calgary Flames",
+  "year" : 1991,
+  "epochTime" : 1770221739718,
+  "winPercentage" : 0.388
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1991,
+  "epochTime" : 1770221741750,
+  "winPercentage" : 0.325
+}, {
+  "teamName" : "Quebec Nordiques",
+  "year" : 1991,
+  "epochTime" : 1770221742160,
+  "winPercentage" : 0.25
+}, {
+  "teamName" : "San Jose Sharks",
+  "year" : 1991,
+  "epochTime" : 1770221742201,
+  "winPercentage" : 0.212
+}, {
+  "teamName" : "Toronto Maple Leafs",
+  "year" : 1991,
+  "epochTime" : 1770221742284,
+  "winPercentage" : 0.375
+}, {
+  "teamName" : "Edmonton Oilers",
+  "year" : 1992,
+  "epochTime" : 1770221742658,
+  "winPercentage" : 0.31
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1992,
+  "epochTime" : 1770221742702,
+  "winPercentage" : 0.31
+}, {
+  "teamName" : "Ottawa Senators",
+  "year" : 1992,
+  "epochTime" : 1770221743977,
+  "winPercentage" : 0.119
+}, {
+  "teamName" : "San Jose Sharks",
+  "year" : 1992,
+  "epochTime" : 1770221744121,
+  "winPercentage" : 0.131
+}, {
+  "teamName" : "Tampa Bay Lightning",
+  "year" : 1992,
+  "epochTime" : 1770221744196,
+  "winPercentage" : 0.274
+}, {
+  "teamName" : "Mighty Ducks of Anaheim",
+  "year" : 1993,
+  "epochTime" : 1770221744367,
+  "winPercentage" : 0.393
+}, {
+  "teamName" : "Edmonton Oilers",
+  "year" : 1993,
+  "epochTime" : 1770221744621,
+  "winPercentage" : 0.298
+}, {
+  "teamName" : "Florida Panthers",
+  "year" : 1993,
+  "epochTime" : 1770221745612,
+  "winPercentage" : 0.393
+}, {
+  "teamName" : "Hartford Whalers",
+  "year" : 1993,
+  "epochTime" : 1770221745646,
+  "winPercentage" : 0.321
+}, {
+  "teamName" : "Los Angeles Kings",
+  "year" : 1993,
+  "epochTime" : 1770221745679,
+  "winPercentage" : 0.321
+}, {
+  "teamName" : "Ottawa Senators",
+  "year" : 1993,
+  "epochTime" : 1770221745843,
+  "winPercentage" : 0.167
+}, {
+  "teamName" : "San Jose Sharks",
+  "year" : 1993,
+  "epochTime" : 1770221745985,
+  "winPercentage" : 0.393
+}, {
+  "teamName" : "Tampa Bay Lightning",
+  "year" : 1993,
+  "epochTime" : 1770221746053,
+  "winPercentage" : 0.357
+}, {
+  "teamName" : "Winnipeg Jets",
+  "year" : 1993,
+  "epochTime" : 1770221746198,
+  "winPercentage" : 0.286
+}, {
+  "teamName" : "Mighty Ducks of Anaheim",
+  "year" : 1994,
+  "epochTime" : 1770221746230,
+  "winPercentage" : 0.333
+}, {
+  "teamName" : "Dallas Stars",
+  "year" : 1994,
+  "epochTime" : 1770221746391,
+  "winPercentage" : 0.354
+} ]
